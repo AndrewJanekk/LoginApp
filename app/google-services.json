@@ -1,13 +1,13 @@
 {
   "project_info": {
-    "project_number": "000000000000",
-    "project_id": "loginapp-placeholder",
-    "storage_bucket": "loginapp-placeholder.appspot.com"
+    "project_number": "524110269999",
+    "project_id": "loginapp-85708",
+    "storage_bucket": "loginapp-85708.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:000000000000:android:0000000000000000",
+        "mobilesdk_app_id": "1:524110269999:android:49867d733a454fdec180da",
         "android_client_info": {
           "package_name": "com.example.loginapp"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "PLACEHOLDER_REPLACE_WITH_REAL_GOOGLE_SERVICES_JSON"
+          "current_key": "AIzaSyALAD2WFKU1bO434Lmt_bD7IjikCMb4cHc"
         }
       ],
       "services": {
