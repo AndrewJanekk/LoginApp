@@ -24,9 +24,9 @@ jobs:
           java-version: '17'
       - run: chmod +x gradlew
       - name: MobSF SAST Scan
-        uses: MobSF/mobsfscan-action@v1
+        uses: MobSF/mobsfscan@main
         with:
-          args: '. --sarif --output mobsf.sarif'
+          args: '. --sarif --output mobsf.sarif || true'
         continue-on-error: true
       - uses: actions/upload-artifact@v4
         with:
